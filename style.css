@@ -28,6 +28,10 @@ padding: 0;
 body {
 font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 background-color: var(--bg);
+background-image: linear-gradient(to top, bottom) url(vscode-local:/c%3A/Users/christian/Desktop/spcffront.jpg);
+background-repeat: no-repeat;
+background-size: 100%;
+background-attachment: fixed;
 color: var(--slate-700);
 line-height: 1.5;
 }
